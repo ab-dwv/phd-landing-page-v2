@@ -1645,7 +1645,7 @@ main {
   color: white;
   clip-path: inset(0);
 }
-.awards-section + .global-section { margin-block-start: 0; }
+.research-domains + .global-section { margin-block-start: 0; }
 /* The photo stays fixed to the viewport and is visible only inside this section. */
 .global-section::before {
   position: fixed;
