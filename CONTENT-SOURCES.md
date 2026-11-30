@@ -41,13 +41,14 @@ Review these facts whenever the university issues a new intake notice. Deploymen
 
 ## Research domain photographs
 
-| Card | Photo source |
+| Domain | Photo source |
 | --- | --- |
-| Artificial Intelligence | Student working in the robotics lab in [Sharda’s international brochure, page 15](https://global.sharda.ac.in/download/usd-brochure.pdf#page=15) |
-| Nuclear Security | Related physics lab activity in [Sharda’s Basic Sciences & Research brochure, page 26](https://www.sharda.ac.in/attachments/school_brochure/SBSR_Brochure_2020.pdf#page=26). The [Physics & Environmental Sciences department](https://www.sharda.ac.in/department/environmental-sciences/) lists a Nuclear Lab. |
-| Renewable Energy | Campus rooftop solar panels in [Sharda’s Environmental Audit, PDF page 31](https://sustainability.sharda.ac.in/files/evironmental-audit-report.pdf#page=31) |
-| Agriculture | Field work in [Sharda’s SDG 15 report, page 19](https://sustainability.sharda.ac.in/files/SDG15.pdf#page=19) |
-| Semiconductors | Related student electronics project in [Sharda’s Engineering & Technology brochure, page 40](https://www.sharda.ac.in/attachments/downloadcenter_files/SSET_Brochure_2024.pdf#page=40). The [electronics engineering department](https://www.sharda.ac.in/department/electrical-electronics-and-communication-engineering/) describes its SEMICON Centre of Excellence. |
-| Food Processing | [Sharda food science students’ visit to Moon Beverages, Greater Noida](https://www.sharda.ac.in/connect/news-details/industrial-visit-to-moon-beverages-greater-noida-march-2025) |
-| Defence | [Sharda University Agra’s visit to the ADRDE research centre](https://www.agra.sharda.ac.in/connect/news-details/industrial-visit-adrde-drdo-agra-09-2025) |
-| Textiles | [Sharda School of Design’s weaving and printing workshop](https://www.sharda.ac.in/connect/news-details/expert-lecture-workshop-handloom-to-hi-tech-evolution-of-weaving-printing-modern-era) |
+| Artificial Intelligence | Student working on a robot in [Sharda’s international brochure, page 15](https://global.sharda.ac.in/download/usd-brochure.pdf#page=15) |
+| Law | Law student portrait in the [Sharda School of Law brochure, page 7](https://www.sharda.ac.in/attachments/school_brochure/SSOL_Brochure_2026.pdf#page=7) |
+| Humanities | Student reading in the library in the [Sharda School of Humanities & Social Sciences brochure, page 5](https://www.sharda.ac.in/attachments/downloadcenter_files/SSHSS_Brochure_2025.pdf#page=5) |
+| Engineering | Civil engineering student with surveying equipment in the [Sharda School of Engineering & Technology brochure, page 36](https://www.sharda.ac.in/attachments/downloadcenter_files/SSET_Brochure_2024.pdf#page=36) |
+| Sciences | Students working with microscopes in the [Sharda School of Basic Sciences & Research brochure, page 16](https://www.sharda.ac.in/attachments/downloadcenter_files/SSBR_2024.pdf#page=16) |
+| Management | Group working on a laptop in the [Sharda School of Business Studies brochure, page 29](https://www.sharda.ac.in/attachments/downloadcenter_files/SBS_Brochure_2024.pdf#page=29) |
+| Design | [Sharda School of Design’s weaving and printing workshop](https://www.sharda.ac.in/connect/news-details/expert-lecture-workshop-handloom-to-hi-tech-evolution-of-weaving-printing-modern-era) |
+| Media | Suno Sharda presenter photographed in the university’s [recording studio](https://sharda.ac.in/campuslife/details/academic-facilities/recording-studio) |
+| Health and Medical Sciences | MBBS students in a clinical training session at the [Sharda School of Medical Sciences & Research skills lab](https://smsr.sharda.ac.in/skill-lab) |

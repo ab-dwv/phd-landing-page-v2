@@ -46,11 +46,10 @@ function setupLoopingCarousel(strip, trackSelector) {
   repeat.setAttribute('aria-hidden', 'true');
   repeat.inert = true;
   track.append(repeat);
-
+  track.style.setProperty('--loop-card-count', cards.childElementCount);
   new IntersectionObserver(([entry]) => {
     strip.classList.toggle('is-visible', entry.isIntersecting);
   }).observe(strip);
-
   strip.classList.add('is-looping');
 }
 

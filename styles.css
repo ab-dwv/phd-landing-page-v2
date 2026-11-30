@@ -330,7 +330,8 @@ main {
 .research-stats-band {
   width: min(calc(100% + 2 * var(--main-gutter)), 100vw);
   margin-inline: calc(-1 * var(--main-gutter));
-  border-top: 1px solid #2c3f4e;
+  --hero-strip-divider: #2c3f4e;
+  border-top: 1px solid var(--hero-strip-divider);
   background: #081f30;
 }
 .research-stats {
@@ -361,7 +362,7 @@ main {
   inset-block: 0;
   inset-inline-end: 0;
   width: 1px;
-  background: #2c3f4e;
+  background: var(--hero-strip-divider);
 }
 .stat-copy {
   display: grid;
@@ -399,7 +400,6 @@ main {
   .research-stats.is-looping .research-stats-track {
     display: flex;
     width: max-content;
-    animation: research-stats-slide-left 36s linear infinite paused;
   }
   .research-stats.is-looping .research-stats-cards {
     display: flex;
@@ -410,15 +410,22 @@ main {
     width: calc(100cqi / var(--stat-columns));
   }
   .stat-icon { transition: transform .24s ease; }
-  .research-stats.is-visible .research-stats-track { animation-play-state: running; }
-  .research-stats.is-looping .research-stats-viewport:focus-visible .research-stats-track { animation-play-state: paused; }
-  @keyframes research-stats-slide-left {
+  .research-stats.is-looping .research-stats-track,
+  .awards-carousel.is-looping .awards-track {
+    animation: carousel-scroll-left calc(var(--loop-card-count) * 4.5s) linear infinite paused;
+  }
+  .research-stats.is-visible .research-stats-track,
+  .awards-carousel.is-visible .awards-track { animation-play-state: running; }
+  .research-stats.is-visible:focus-within .research-stats-track,
+  .awards-carousel.is-visible:focus-within .awards-track { animation-play-state: paused; }
+  @keyframes carousel-scroll-left {
     from { transform: translateX(0); }
     to { transform: translateX(-50%); }
   }
 }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
-  .research-stats.is-looping:hover .research-stats-track { animation-play-state: paused; }
+  .research-stats.is-visible:hover .research-stats-track,
+  .awards-carousel.is-visible:hover .awards-track { animation-play-state: paused; }
   .stat:hover .stat-icon { transform: translateY(-2px); }
 }
 @media (width < 1000px) {
@@ -1282,26 +1289,29 @@ main {
   line-height: 1.5;
 }
 .awards-carousel {
-  --awards-gap: clamp(14px, 1.55vw, 24px);
   --awards-visible: 3.5;
-  --awards-visible-gaps: 3;
+  --awards-gap: clamp(14px, 1.55vw, 24px);
+  container-type: inline-size;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
 }
-.awards-grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: var(--awards-gap);
-}
+.awards-carousel:focus-visible { outline-offset: -3px; }
+.awards-track, .awards-grid { display: flex; width: max-content; }
+.awards-grid { gap: var(--awards-gap); }
 .awards-grid[aria-hidden="true"] { display: none; }
 .award-card {
   --award-inset: clamp(14px, 1.55vw, 24px);
   display: grid;
   grid-template-rows: auto auto 1fr;
+  flex: none;
+  width: calc((100cqi - (var(--awards-visible) - 1) * var(--awards-gap)) / var(--awards-visible));
   min-width: 0;
   overflow: hidden;
   border: 1px solid #d9e5ec;
   border-radius: 16px;
   background: #fff;
   color: var(--navy);
+  scroll-snap-align: start;
 }
 .award-logo {
   display: grid;
@@ -1324,6 +1334,7 @@ main {
   font-size: clamp(.875rem, 1.45vw, 1.375rem);
   font-weight: 700;
   line-height: 1.1;
+  text-align: start;
 }
 .award-logo-mark {
   --the-mark-height: clamp(52px, 6vw, 88px);
@@ -1406,45 +1417,28 @@ main {
   .awards-intro > .is-in-view { animation: section-rise .55s cubic-bezier(.22, .72, .34, 1) backwards; }
   .awards-intro > p.is-in-view { animation-delay: .07s; }
   .awards-carousel.is-in-view { animation: section-rise .58s cubic-bezier(.22, .72, .34, 1) .10s backwards; }
-  .awards-carousel.is-looping { container-type: inline-size; overflow: hidden; }
-  .awards-carousel.is-looping .awards-track {
-    display: flex;
-    width: max-content;
-    animation: awards-scroll-left 60s linear infinite paused;
+  .awards-carousel.is-looping {
+    overflow: hidden;
+    scroll-snap-type: none;
+    mask-image: linear-gradient(to right, #000 calc(100% - 20px), transparent);
   }
-  .awards-carousel.is-looping .awards-grid {
-    display: flex;
-    flex: none;
-    padding-inline-end: var(--awards-gap);
-  }
-  .awards-carousel.is-looping .award-card {
-    flex: none;
-    width: calc((100cqi - var(--awards-visible-gaps) * var(--awards-gap)) / var(--awards-visible));
-  }
-  .awards-carousel.is-visible .awards-track { animation-play-state: running; }
-  .awards-carousel.is-looping:focus-within .awards-track { animation-play-state: paused; }
-  @keyframes awards-scroll-left {
-    from { transform: translateX(0); }
-    to { transform: translateX(-50%); }
-  }
+  .awards-carousel.is-looping .awards-grid { padding-inline-end: var(--awards-gap); }
+  .awards-carousel.is-looping .awards-grid[aria-hidden="true"] { display: flex; }
 }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
-  .awards-carousel.is-looping:hover .awards-track { animation-play-state: paused; }
-  .award-logo > img, .award-logo-asia > span { transition: transform .28s cubic-bezier(.22, .72, .34, 1); }
-  .award-card:hover .award-logo > img, .award-card:hover .award-logo-asia > span { transform: translateY(-3px); }
+  .award-card { transition: border-color .24s ease; }
+  .award-card:hover { border-color: #b9cedd; }
+  .award-logo { transition: transform .28s cubic-bezier(.22, .72, .34, 1); }
+  .award-card:hover .award-logo { transform: translateY(-2px); }
 }
 @media (max-width: 1050px) {
-  .awards-carousel { --awards-visible: 2.5; --awards-visible-gaps: 2; }
-  .awards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .awards-carousel { --awards-visible: 2.5; }
 }
 @media (width < 700px) {
-  .awards-carousel { --awards-visible: 1.5; --awards-visible-gaps: 1; }
+  .awards-carousel { --awards-visible: 1.5; }
 }
 @media (width < 390px) {
   .awards-carousel { --awards-visible: 1.25; }
-}
-@media (max-width: 540px) {
-  .awards-grid { grid-template-columns: minmax(0, 1fr); }
 }
 .research-domains {
   width: min(calc(100% + 2 * var(--main-gutter)), 100vw);
