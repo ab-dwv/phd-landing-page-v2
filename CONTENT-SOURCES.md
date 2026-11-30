@@ -40,11 +40,11 @@ Review these facts whenever the university issues a new intake notice. Deploymen
 
 | Card | Photo source |
 | --- | --- |
-| Artificial Intelligence | [Pleiades supercomputer](https://commons.wikimedia.org/wiki/File:Pleiades_supercomputer.jpg) |
-| Nuclear Security | [Handheld radiation detector](https://commons.wikimedia.org/wiki/File:Geiger_counter_dosimeter_measuring_radiation_(cropped).JPG) |
-| Renewable Energy | [Solar farm in Wisconsin](https://commons.wikimedia.org/wiki/File:Solar_farm_in_Wisconsin_01.jpg) |
-| Agriculture | [Crop rows](https://commons.wikimedia.org/wiki/File:Crop_rows_(Unsplash).jpg) |
-| Semiconductors | [Silicon wafer researcher](https://commons.wikimedia.org/wiki/File:Silicon_wafer_researcher.jpg) |
-| Food Processing | [Onion processing at Bland Farms](https://commons.wikimedia.org/wiki/File:Fruits_and_Vegetables_(20170620-OSEC-PJK-1536).jpg) |
-| Defence | [Radar antenna](https://commons.wikimedia.org/wiki/File:Radar_antenna.jpg) |
-| Textiles | [Textile weaving machine](https://commons.wikimedia.org/wiki/File:Weaving_machine_textile.jpg) |
+| Artificial Intelligence | Student working in the robotics lab in [Sharda’s international brochure, page 15](https://global.sharda.ac.in/download/usd-brochure.pdf#page=15) |
+| Nuclear Security | Related physics lab activity in [Sharda’s Basic Sciences & Research brochure, page 26](https://www.sharda.ac.in/attachments/school_brochure/SBSR_Brochure_2020.pdf#page=26). The [Physics & Environmental Sciences department](https://www.sharda.ac.in/department/environmental-sciences/) lists a Nuclear Lab. |
+| Renewable Energy | Campus rooftop solar panels in [Sharda’s Environmental Audit, PDF page 31](https://sustainability.sharda.ac.in/files/evironmental-audit-report.pdf#page=31) |
+| Agriculture | Field work in [Sharda’s SDG 15 report, page 19](https://sustainability.sharda.ac.in/files/SDG15.pdf#page=19) |
+| Semiconductors | Related student electronics project in [Sharda’s Engineering & Technology brochure, page 40](https://www.sharda.ac.in/attachments/downloadcenter_files/SSET_Brochure_2024.pdf#page=40). The [electronics engineering department](https://www.sharda.ac.in/department/electrical-electronics-and-communication-engineering/) describes its SEMICON Centre of Excellence. |
+| Food Processing | [Sharda food science students’ visit to Moon Beverages, Greater Noida](https://www.sharda.ac.in/connect/news-details/industrial-visit-to-moon-beverages-greater-noida-march-2025) |
+| Defence | [Sharda University Agra’s visit to the ADRDE research centre](https://www.agra.sharda.ac.in/connect/news-details/industrial-visit-adrde-drdo-agra-09-2025) |
+| Textiles | [Sharda School of Design’s weaving and printing workshop](https://www.sharda.ac.in/connect/news-details/expert-lecture-workshop-handloom-to-hi-tech-evolution-of-weaving-printing-modern-era) |

@@ -370,22 +370,23 @@
     <section class="welcome-section" id="welcome" aria-labelledby="welcome-title">
       <div class="welcome-inner">
         <div class="welcome-layout">
-          <div class="welcome-copy">
-            <h2 id="welcome-title">Welcome to <span>Sharda University</span></h2>
-            <p>Sharda University has over the years become one of the leading centres of education, research and innovation in Delhi NCR region. Established through an act of State Legislature of Uttar Pradesh (14 of 2009),</p>
-            <p><strong>Sharda University offers over 135+ programmes</strong> in various disciplines. It's a part of the renowned Sharda Group with operations in areas like Education, Healthcare and IT.</p>
-            <p>Being the only <strong>global university in India with students from 95+ countries</strong>, and academic partnerships with <strong>330+ Universities</strong> across the world-USA, UK, Italy, Canada, Russia, Slovenia, et al, the University offers a truly international learning environment.</p>
-            <div class="welcome-quote">
-              <span>That’s why it says,</span>
-              <blockquote>“The World is Here, Where are You?”</blockquote>
-            </div>
-          </div>
+          <h2 id="welcome-title" class="welcome-title"><span class="welcome-title-intro">Welcome to</span> <span class="welcome-title-name">Sharda University</span></h2>
 
           <figure class="welcome-photo">
             <div class="welcome-image-frame">
-              <img src="assets/sharda-campus.webp" alt="Aerial view of the Sharda University campus" width="800" height="659" loading="lazy">
+              <img src="assets/sharda-campus.webp" alt="Aerial view of the Sharda University campus" width="800" height="659" loading="lazy" decoding="async">
             </div>
+            <figcaption class="welcome-quote">
+              <span>That’s why it says,</span>
+              <blockquote>“The World is Here, Where are You?”</blockquote>
+            </figcaption>
           </figure>
+
+          <div class="welcome-copy">
+            <p class="welcome-lead">Sharda University has over the years become one of the leading centres of education, research and innovation in Delhi NCR region. Established through an act of State Legislature of Uttar Pradesh (14 of 2009),</p>
+            <p><strong>Sharda University offers over 135+ programmes</strong> in various disciplines. It's a part of the renowned Sharda Group with operations in areas like Education, Healthcare and IT.</p>
+            <p>Being the only <strong>global university in India with students from 95+ countries</strong>, and academic partnerships with <strong>350+ Universities</strong> across the world-USA, UK, Italy, Canada, Russia, Slovenia, et al, the University offers a truly international learning environment.</p>
+          </div>
         </div>
 
         <div class="welcome-facts">
@@ -397,7 +398,7 @@
             </div>
             <div class="welcome-metric welcome-metric-tinted">
               <dt>Distinguished faculty</dt>
-              <dd><span class="welcome-metric-icon" aria-hidden="true"><svg><use href="#user" /></svg></span><span class="welcome-metric-value">1,047<span>+</span></span></dd>
+              <dd><span class="welcome-metric-icon" aria-hidden="true"><svg><use href="#user" /></svg></span><span class="welcome-metric-value">1,100<span>+</span></span></dd>
             </div>
             <div class="welcome-metric">
               <dt>Corporates visited</dt>
@@ -413,7 +414,7 @@
             </div>
             <div class="welcome-metric welcome-metric-tinted">
               <dt>Functional MOUs</dt>
-              <dd><span class="welcome-metric-icon" aria-hidden="true"><svg><use href="#partnership" /></svg></span><span class="welcome-metric-value">330<span>+</span></span></dd>
+              <dd><span class="welcome-metric-icon" aria-hidden="true"><svg><use href="#partnership" /></svg></span><span class="welcome-metric-value">350<span>+</span></span></dd>
             </div>
             <div class="welcome-metric">
               <dt>Alumni across the world</dt>
@@ -461,7 +462,7 @@
             <span class="why-icon" aria-hidden="true">
               <svg><use href="#projects" /></svg>
             </span>
-            <p>Major funded research projects worth <strong>Rs. 22.74 crores</strong> are running in the university</p>
+            <p>Major funded research projects worth <strong>Rs. 27 crores</strong> are running in the university</p>
           </li>
           <li>
             <span class="why-icon" aria-hidden="true">
@@ -479,7 +480,7 @@
             <span class="why-icon" aria-hidden="true">
               <svg><use href="#research-award" /></svg>
             </span>
-            <p><strong>Education Excellence Award by ASSOCHAM</strong> supported by Ministry of Commerce, Govt. of India</p>
+            <p><strong>Member institute in ‘ASTRA-Q’, </strong>a National Quantum Mission research project led by IIT Indore.</p>
           </li>
         </ul>
       </div>
@@ -500,9 +501,11 @@
           </div>
         </div>
         <figure class="compute-visual">
-          <img src="assets/sharda-dgx-h100.webp"
-            alt="Sharda University's NVIDIA DGX H100 facility, showing the DGX system, Dell and Hexadata servers, KVM switch and fire suppression unit"
-            width="686" height="1037" loading="lazy">
+          <div class="compute-image">
+            <img src="assets/sharda-dgx-h100.webp"
+              alt="Sharda University's NVIDIA DGX H100 facility, showing the DGX system, Dell and Hexadata servers, KVM switch and fire suppression unit"
+              width="686" height="1037" loading="lazy">
+          </div>
           <figcaption>NVIDIA DGX H100 at Sharda University</figcaption>
         </figure>
 
@@ -631,11 +634,11 @@
           <p>Sharda University’s research ecosystem supports interdisciplinary exploration across critical technologies, strategic sectors and innovation-led industries.</p>
         </header>
 
-        <ul class="research-domains-grid" role="list">
+        <ul class="research-domains-grid" id="research-domain-cards" role="list" aria-label="Research domain cards" tabindex="0">
           <li>
             <div class="research-domain-card">
               <div class="research-domain-media">
-                <img src="assets/research-domains/ai.webp" alt="Server racks in NASA’s Pleiades supercomputer" loading="lazy" decoding="async">
+                <img src="assets/research-domains/ai.webp" alt="A student working on a robot in Sharda University's robotics lab" loading="lazy" decoding="async">
               </div>
               <div class="research-domain-content">
                 <div class="research-domain-heading">
@@ -649,7 +652,7 @@
           <li>
             <div class="research-domain-card">
               <div class="research-domain-media">
-                <img src="assets/research-domains/nuclear-security.webp" alt="Handheld radiation detector" loading="lazy" decoding="async">
+                <img src="assets/research-domains/nuclear-security.webp" alt="Students using measurement equipment in Sharda University's physics laboratory" loading="lazy" decoding="async">
               </div>
               <div class="research-domain-content">
                 <div class="research-domain-heading">
@@ -663,7 +666,7 @@
           <li>
             <div class="research-domain-card">
               <div class="research-domain-media">
-                <img src="assets/research-domains/renewable-energy.webp" alt="Rows of photovoltaic panels at a solar farm" loading="lazy" decoding="async">
+                <img src="assets/research-domains/renewable-energy.webp" alt="Solar panels on the roofs of Sharda University buildings" loading="lazy" decoding="async">
               </div>
               <div class="research-domain-content">
                 <div class="research-domain-heading">
@@ -677,7 +680,7 @@
           <li>
             <div class="research-domain-card">
               <div class="research-domain-media">
-                <img src="assets/research-domains/agriculture.webp" alt="Rows of crops in a farm field" loading="lazy" decoding="async">
+                <img src="assets/research-domains/agriculture.webp" alt="Participants working in a wet crop field at Sharda University" loading="lazy" decoding="async">
               </div>
               <div class="research-domain-content">
                 <div class="research-domain-heading">
@@ -691,7 +694,7 @@
           <li>
             <div class="research-domain-card">
               <div class="research-domain-media">
-                <img src="assets/research-domains/semiconductors.webp" alt="Researcher holding a silicon wafer" loading="lazy" decoding="async">
+                <img src="assets/research-domains/semiconductors.webp" alt="Students examining an electronics project in Sharda University's engineering brochure" loading="lazy" decoding="async">
               </div>
               <div class="research-domain-content">
                 <div class="research-domain-heading">
@@ -705,7 +708,7 @@
           <li>
             <div class="research-domain-card">
               <div class="research-domain-media">
-                <img src="assets/research-domains/food-processing.webp" alt="Workers processing onions on a production line" loading="lazy" decoding="async">
+                <img src="assets/research-domains/food-processing.webp" alt="Sharda University food science students at the Moon Beverages plant" loading="lazy" decoding="async">
               </div>
               <div class="research-domain-content">
                 <div class="research-domain-heading">
@@ -719,7 +722,7 @@
           <li>
             <div class="research-domain-card">
               <div class="research-domain-media">
-                <img src="assets/research-domains/defence.webp" alt="Large radar antenna" loading="lazy" decoding="async">
+                <img src="assets/research-domains/defence.webp" alt="Sharda University Agra students visiting a DRDO research centre" loading="lazy" decoding="async">
               </div>
               <div class="research-domain-content">
                 <div class="research-domain-heading">
@@ -733,7 +736,7 @@
           <li>
             <div class="research-domain-card">
               <div class="research-domain-media">
-                <img src="assets/research-domains/textiles.webp" alt="Industrial loom weaving fabric" loading="lazy" decoding="async">
+                <img src="assets/research-domains/textiles.webp" alt="An instructor demonstrating textile techniques to Sharda School of Design students" loading="lazy" decoding="async">
               </div>
               <div class="research-domain-content">
                 <div class="research-domain-heading">
@@ -745,14 +748,23 @@
             </div>
           </li>
         </ul>
+        <div class="research-domains-controls" role="group" aria-label="Research domain navigation" hidden>
+          <button type="button" aria-label="Previous research domain" aria-controls="research-domain-cards">
+            <svg aria-hidden="true"><use href="#arrow" /></svg>
+          </button>
+          <span class="research-domains-position" role="status"></span>
+          <button type="button" aria-label="Next research domain" aria-controls="research-domain-cards">
+            <svg aria-hidden="true"><use href="#arrow" /></svg>
+          </button>
+        </div>
       </div>
     </section>
 
     <section class="global-section" id="global" aria-labelledby="global-title">
       <div class="global-inner">
         <div class="global-copy">
-          <h2 id="global-title"><span class="global-title-number">330<span>+</span></span> <span class="global-title-label">GLOBAL MoUs</span></h2>
-          <p>Sharda University’s 330+ global MoUs with leading universities, research centres and industries provide joint research opportunities, faculty exchange, and access to specialised labs—connecting every scholar to a truly international knowledge network.</p>
+          <h2 id="global-title"><span class="global-title-number">350<span>+</span></span> <span class="global-title-label">GLOBAL MoUs</span></h2>
+          <p>Sharda University’s 350+ global MoUs with leading universities, research centres and industries provide joint research opportunities, faculty exchange, and access to specialised labs—connecting every scholar to a truly international knowledge network.</p>
         </div>
         <div class="global-partners">
           <div id="global-logos">
@@ -805,65 +817,6 @@
           </button>
         </div>
       </div>
-    </section>
-    <section class="life-section" id="life-at-sharda" aria-labelledby="life-title">
-      <div class="life-layout">
-        <h2 id="life-title" class="life-heading">Life at <span>Sharda</span></h2>
-        <ul class="life-gallery" id="life-gallery" role="list">
-          <li>
-            <a class="life-photo" href="assets/life-at-sharda/campus-celebrations.webp" aria-label="View photo of campus celebrations">
-              <img src="assets/life-at-sharda/campus-celebrations.webp" alt="Students dancing and cheering together at an evening campus event" width="1600" height="1066" loading="lazy" decoding="async">
-              <span class="life-photo-caption">Campus celebrations</span>
-              <span class="life-photo-open" aria-hidden="true"><svg><use href="#arrow" /></svg></span>
-            </a>
-          </li>
-          <li>
-            <a class="life-photo life-photo-culture" href="assets/life-at-sharda/cultural-showcase.webp" aria-label="View photo of the cultural showcase">
-              <img src="assets/life-at-sharda/cultural-showcase.webp" alt="Dancers performing together on Sharda University's international community stage" width="1440" height="735" loading="lazy" decoding="async">
-              <span class="life-photo-caption">Cultural showcase</span>
-              <span class="life-photo-open" aria-hidden="true"><svg><use href="#arrow" /></svg></span>
-            </a>
-          </li>
-          <li>
-            <a class="life-photo life-photo-music" href="assets/life-at-sharda/live-music.webp" aria-label="View photo of live music">
-              <img src="assets/life-at-sharda/live-music.webp" alt="Singer performing on stage under red concert lights" width="1440" height="960" loading="lazy" decoding="async">
-              <span class="life-photo-caption">Live music</span>
-              <span class="life-photo-open" aria-hidden="true"><svg><use href="#arrow" /></svg></span>
-            </a>
-          </li>
-          <li>
-            <a class="life-photo life-photo-motorcycles" href="assets/life-at-sharda/motorcycle-showcase.webp" aria-label="View photo of the motorcycle showcase">
-              <img src="assets/life-at-sharda/motorcycle-showcase.webp" alt="A campus crowd watching two helmeted riders at a motorcycle showcase" width="1440" height="959" loading="lazy" decoding="async">
-              <span class="life-photo-caption">Motorcycle showcase</span>
-              <span class="life-photo-open" aria-hidden="true"><svg><use href="#arrow" /></svg></span>
-            </a>
-          </li>
-        </ul>
-        <div class="life-controls" role="group" aria-label="Campus photo navigation" hidden>
-          <button class="life-control life-previous" type="button" aria-label="Previous photo" aria-controls="life-gallery">
-            <svg aria-hidden="true"><use href="#arrow" /></svg>
-          </button>
-          <div class="life-indicators"></div>
-          <button class="life-control life-next" type="button" aria-label="Next photo" aria-controls="life-gallery">
-            <svg aria-hidden="true"><use href="#arrow" /></svg>
-          </button>
-          <button class="life-control life-autoplay" type="button" aria-label="Pause photo autoplay" aria-controls="life-gallery">
-            <svg aria-hidden="true" viewBox="0 0 24 24"><path class="life-pause-icon" d="M9 6v12m6-12v12"/><path class="life-play-icon" d="m9 5 11 7-11 7z"/></svg>
-          </button>
-        </div>
-        <p class="visually-hidden" role="status" data-life-status></p>
-      </div>
-      <dialog class="life-lightbox" aria-labelledby="life-lightbox-caption">
-        <form method="dialog">
-          <button class="life-lightbox-close" type="submit" aria-label="Close photo" autofocus>
-            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" /></svg>
-          </button>
-        </form>
-        <figure>
-          <img src="assets/life-at-sharda/campus-celebrations.webp" alt="" loading="lazy">
-          <figcaption id="life-lightbox-caption">Campus celebrations</figcaption>
-        </figure>
-      </dialog>
     </section>
     <section class="testimonials" id="testimonials" aria-labelledby="testimonials-title" aria-describedby="testimonials-note">
       <div class="testimonials-layout">
