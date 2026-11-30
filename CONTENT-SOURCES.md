@@ -20,6 +20,9 @@ The redesign uses Sharda's own published material. An older January 2026 “appl
 | University privacy policy | https://www.sharda.ac.in/privacy-policy |
 | Global Tie-Ups background | 2482 × 1807 campus photograph from [Sharda University’s Executive MBA brochure, page 4](https://www.sharda.ac.in/attachments/downloadcenter_files/Executive_MBA_Flyer1.pdf#page=4) |
 | Awards & Achievements background | Auditorium photograph supplied by the user (`Image-1738048127111.jpg`) |
+| THE World University Rankings 2027, 651–700 | [Times Higher Education’s Sharda University profile](https://www.timeshighereducation.com/world-university-rankings/sharda-university) |
+| THE Asia University Rankings 2026, 301–350 | [Sharda School of Law brochure, page 2](https://www.sharda.ac.in/attachments/school_brochure/SSOL_Brochure_2026.pdf#page=2) |
+| QS Southern Asia, 120th, and THE and QS logo artwork | [Sharda University’s MBA admissions site](https://admissions.sharda.ac.in/mba/) |
 
 ## Choices made for accuracy
 

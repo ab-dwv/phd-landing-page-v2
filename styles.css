@@ -1256,9 +1256,7 @@ main {
   margin-inline: calc(-1 * var(--main-gutter));
   padding: clamp(44px, 4.75vw, 76px) clamp(18px, 5vw, 88px) clamp(20px, 2vw, 32px);
   scroll-margin-top: 32px;
-  background:
-    radial-gradient(ellipse at 92% 0%, #2368bd, transparent 62%),
-    linear-gradient(132deg, var(--navy) 12%, #123f80);
+  background: var(--navy);
   color: #fff;
 }
 .awards-layout {
@@ -1295,80 +1293,115 @@ main {
 }
 .awards-grid[aria-hidden="true"] { display: none; }
 .award-card {
+  --award-inset: clamp(14px, 1.55vw, 24px);
   display: grid;
-  align-content: start;
-  gap: 12px;
+  grid-template-rows: auto auto 1fr;
   min-width: 0;
-  padding: clamp(14px, 1.5vw, 22px);
-  border: 1px solid #d1e7ff46;
-  border-top: 3px solid var(--yellow);
-  border-radius: 14px;
-  background: linear-gradient(155deg, #ffffff1c, #ffffff08);
-  box-shadow: 0 10px 24px #021d3929;
-  color: #edf4ff;
-  text-align: center;
+  overflow: hidden;
+  border: 1px solid #d9e5ec;
+  border-radius: 16px;
+  background: #fff;
+  color: var(--navy);
 }
 .award-logo {
-  height: clamp(76px, 6vw, 96px);
-  padding: 10px 14px;
-  border-radius: 9px;
-  background: #fff;
+  display: grid;
+  place-items: center;
+  height: clamp(124px, 10.8vw, 164px);
+  padding: 14px var(--award-inset);
 }
 .award-logo img {
   display: block;
-  width: 100%;
-  height: 100%;
+  width: auto;
+  max-width: 100%;
+  height: clamp(78px, 7.1vw, 108px);
   object-fit: contain;
 }
-.award-card h3 {
-  margin: 0;
-  color: #fff;
-  font-size: clamp(1.0625rem, 1.3vw, 1.25rem);
-  font-weight: 650;
-  line-height: 1.25;
+.award-logo-asia {
+  display: flex;
+  justify-content: center;
+  gap: clamp(8px, 1vw, 14px);
+  color: #111;
+  font-size: clamp(.875rem, 1.45vw, 1.375rem);
+  font-weight: 700;
+  line-height: 1.1;
 }
-.award-card h3 span {
-  color: #d9e9ff;
-  font-size: .875em;
-  font-weight: 600;
+.award-logo-mark {
+  --the-mark-height: clamp(52px, 6vw, 88px);
+  flex: 0 0 calc(var(--the-mark-height) * .92);
+  overflow: hidden;
 }
+.award-logo-mark img { max-width: none; height: var(--the-mark-height); }
+.award-logo-asia strong { color: #b91437; }
+.award-card h3,
 .award-standing,
 .award-rankings,
 .award-scope {
   margin: 0;
-  line-height: 1.45;
+  background: #edf4f8;
+}
+.award-card h3 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 5px 8px;
+  padding: 8px var(--award-inset) 2px;
+  border-top: 1px solid #dde8ee;
+  font-size: clamp(.8125rem, 1.05vw, .9375rem);
+  font-weight: 700;
+  line-height: 1.25;
+}
+.award-card h3 span {
+  padding: 2px 6px;
+  border-radius: 5px;
+  background: #fff2cb;
+  color: #5b450c;
+  font-size: .75rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.award-standing,
+.award-rankings,
+.award-scope {
+  min-height: 45px;
+  padding: 4px var(--award-inset) 10px;
+  color: #3a5262;
+  font-size: .8125rem;
+  line-height: 1.35;
 }
 .award-standing {
   display: flex;
-  align-items: baseline;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 4px 7px;
+  align-items: center;
+  gap: clamp(9px, 1.05vw, 16px);
 }
 .award-standing strong,
 .award-rankings dd {
-  color: var(--yellow);
+  color: #0b4a6a;
   font-weight: 750;
   line-height: 1;
   font-variant-numeric: tabular-nums;
 }
-.award-standing strong { font-size: 1.625rem; }
-.award-standing sup { margin-inline-start: 2px; font-size: .55em; }
+.award-standing strong { flex-shrink: 0; font-size: clamp(1.25rem, 1.8vw, 1.625rem); }
+.award-standing sup { margin-inline-start: 1px; font-size: .48em; }
 .award-rankings {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: center;
+  padding-inline: calc(var(--award-inset) / 2);
 }
 .award-rankings > div {
   display: flex;
   flex-direction: column-reverse;
-  gap: 4px;
+  gap: 3px;
+  text-align: center;
 }
-.award-rankings > div + div { border-inline-start: 1px solid #d1e7ff46; }
-.award-rankings dt { font-size: .875rem; }
+.award-rankings > div + div { border-inline-start: 1px solid #cddfe9; }
+.award-rankings dt { font-size: .75rem; }
 .award-rankings dd {
   margin: 0;
-  font-size: 1.375rem;
+  font-size: clamp(1rem, 1.4vw, 1.25rem);
 }
+.award-scope { display: grid; align-content: center; }
 @media (prefers-reduced-motion: no-preference) {
   .awards-intro > .is-in-view { animation: section-rise .55s cubic-bezier(.22, .72, .34, 1) backwards; }
   .awards-intro > p.is-in-view { animation-delay: .07s; }
@@ -1377,7 +1410,7 @@ main {
   .awards-carousel.is-looping .awards-track {
     display: flex;
     width: max-content;
-    animation: awards-scroll-left 44s linear infinite paused;
+    animation: awards-scroll-left 60s linear infinite paused;
   }
   .awards-carousel.is-looping .awards-grid {
     display: flex;
@@ -1397,8 +1430,8 @@ main {
 }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
   .awards-carousel.is-looping:hover .awards-track { animation-play-state: paused; }
-  .award-logo img { transition: transform .28s cubic-bezier(.22, .72, .34, 1); }
-  .award-card:hover .award-logo img { transform: scale(1.07); }
+  .award-logo > img, .award-logo-asia > span { transition: transform .28s cubic-bezier(.22, .72, .34, 1); }
+  .award-card:hover .award-logo > img, .award-card:hover .award-logo-asia > span { transform: translateY(-3px); }
 }
 @media (max-width: 1050px) {
   .awards-carousel { --awards-visible: 2.5; --awards-visible-gaps: 2; }
@@ -1618,6 +1651,7 @@ main {
   color: white;
   clip-path: inset(0);
 }
+.awards-section + .global-section { margin-block-start: 0; }
 /* The photo stays fixed to the viewport and is visible only inside this section. */
 .global-section::before {
   position: fixed;
